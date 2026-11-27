@@ -1,0 +1,67 @@
+{
+  "name": "@vocllum/dsh-review",
+  "version": "0.1.0",
+  "private": true,
+  "description": "/review: an independent, sandboxed reviewer subagent that checks your agent's recent work against the real diff and the real command log.",
+  "license": "MIT",
+  "author": "Vocllum",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vocllum/dsh-review.git"
+  },
+  "homepage": "https://github.com/Vocllum/dsh-review#readme",
+  "bugs": {
+    "url": "https://github.com/Vocllum/dsh-review/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "review",
+    "code-review",
+    "subagent"
+  ],
+  "icon": "./icon.svg",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "host",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "scripts": {
+    "test": "node --test \"dev/tests/*.test.mjs\""
+  },
+  "engines": {
+    "node": ">=22.19.0",
+    "dsh": ">=0.2.2-rc.3 <0.3.0-0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-llm": ">=0.2.2-rc.3 <0.3.0-0",
+    "@deepseek-ai/dsh-sandbox-policy": ">=0.2.2-rc.3 <0.3.0-0",
+    "@deepseek-ai/dsh-tools": ">=0.2.2-rc.3 <0.3.0-0",
+    "@deepseek-ai/schemastery": ">=3.18.4 <4.0.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "@vocllum/review-e2e-driver",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./index.js" },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-agent": ">=0.2.2-rc.3 <0.3.0-0",
+    "@deepseek-ai/dsh-llm": ">=0.2.2-rc.3 <0.3.0-0"
+  },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
+}

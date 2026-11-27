@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Independent review",
+    "description": "Type /review to have an independent reviewer check your agent's recent work against the real diff and the real command log. The reviewer is a fresh subagent that has not seen your conversation. It works in the background on a private copy of your project, and an operating-system sandbox keeps its file writes there; the sandbox is tested before every review, and the report says where it falls short. It limits files, not the network. The report comes back into the conversation, and your agent checks each finding and tells you, without editing anything until you say so. Add what to look at in plain words (/review the migration); /review stop cancels. There is no time limit: only a generous step limit as a safety net, and a reviewer that shows no sign of life for ten minutes (the default) is stopped. Choose the reviewer's model, reasoning effort and budget below. Every review makes extra model requests and sends the evidence, the diff included, to the reviewer's model.",
+    "detail": "docs/DETAIL.md"
+  }
+}
