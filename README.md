@@ -48,11 +48,19 @@ Open the plugin on the Plugins page and press **Configure**. A change applies fr
 
 ## Install
 
+In DSH, open **Plugins**, choose **Add plugin**, and enter:
+
+```
+github:Vocllum/dsh-review
+```
+
+Or from a terminal:
+
 ```sh
 dsh plugin --profile desktop add "github:Vocllum/dsh-review"
 ```
 
-Use `--profile web` for `dsh web`. For DSH Desktop, launch it once, quit it fully, run the command, then start it again.
+For DSH Desktop, open it once, quit it fully, run the command, then open it again. If your terminal has no `dsh`, install it from the app menu: **Manage dsh Command…**. Use `--profile web` for `dsh web`.
 
 Requires DSH `>=0.2.2-rc.3 <0.3.0` and Node 22.19 or newer. Every review makes extra model requests and sends the evidence, the diff included, to the reviewer's model.
 

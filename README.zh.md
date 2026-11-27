@@ -48,11 +48,19 @@
 
 ## 安装
 
+在 DSH 里打开**插件**，点**添加插件**，输入：
+
+```
+github:Vocllum/dsh-review
+```
+
+或者在终端里：
+
 ```sh
 dsh plugin --profile desktop add "github:Vocllum/dsh-review"
 ```
 
-`dsh web` 用 `--profile web`。DSH 桌面端：先启动一次，完全退出，运行命令，再重新打开。
+桌面端：先打开一次，完全退出，运行命令，再重新打开。终端里没有 `dsh` 的话，在应用菜单里选**管理 dsh 命令…**安装。`dsh web` 用 `--profile web`。
 
 需要 DSH `>=0.2.2-rc.3 <0.3.0` 和 Node 22.19 以上。每次审查都会产生额外的模型请求，并把证据（含 diff）发给审查员所用的模型。
 
